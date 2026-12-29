@@ -12,3 +12,9 @@ Python developer working in data science and machine learning, with a particular
 
 **Data and ML:** Python, SQL, Pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Jupyter  
 **Automation:** Selenium, BeautifulSoup
+
+### Get in touch
+
+Open to remote Data Scientist and ML Engineer roles.
+
+[LinkedIn](https://www.linkedin.com/in/tabibkhan)
